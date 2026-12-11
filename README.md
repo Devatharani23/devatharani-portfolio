@@ -1,23 +1,32 @@
-#  Devatharani's Portfolio
+# Devatharani's Portfolio
 
-A React + Vite portfolio with a fixed sidebar, split-screen hero, approved illustrated avatar, floating code-editor panel, bento sections, project showcases, skill constellation, journey timeline and interactive terminal.
+A personal developer portfolio built with **React.js and Vite**, showcasing my technical skills, projects, internship experience, and journey in Information Technology.
 
-## Run locally
+🌐 **Live Portfolio:** https://nexora-portfolio-fix.vercel.app
+
+## Features
+
+- Interactive hero section with an illustrated avatar and floating code-editor panel.
+- Fixed sidebar navigation.
+- About Me section highlighting my background and interests.
+- Interactive technical skills constellation.
+- Project showcase featuring personal, academic, and internship projects.
+- Journey timeline covering education, internship, and projects.
+- Interactive terminal for exploring portfolio information.
+- Responsive design for different screen sizes.
+
+## Tech Stack
+
+- React.js
+- JavaScript
+- Vite
+- HTML5
+- CSS3
+- Lucide React
+
+## Run Locally
+
+Clone the repository:
 
 ```bash
-npm install
-npm run dev
-```
-
-## Build for production
-
-```bash
-npm run build
-npm run preview
-```
-
-## Personalize before publishing
-
-Search the source for `YOUR_EMAIL@example.com`, `https://github.com/` and `https://www.linkedin.com/` and replace these placeholders with your real public links. Add a resume PDF in `public/` and wire the resume action when the final file is ready. Review the education wording and project descriptions for accuracy before publishing.
-
-The avatar in `public/avatar.png` is the illustration approved by the portfolio owner.
+git clone https://github.com/Devatharani23/NEXORA_Portfolio_Fix.git
