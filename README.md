@@ -2,7 +2,7 @@
 
 A personal developer portfolio built with **React.js and Vite**, showcasing my technical skills, projects, internship experience, and journey in Information Technology.
 
-🌐 **Live Portfolio:** https://nexora-portfolio-fix.vercel.app
+🌐 **Live Portfolio:** [Visit My Portfolio](https://nexora-portfolio-fix.vercel.app)
 
 ## Features
 
@@ -30,3 +30,53 @@ Clone the repository:
 
 ```bash
 git clone https://github.com/Devatharani23/NEXORA_Portfolio_Fix.git
+```
+
+Navigate to the project directory:
+
+```bash
+cd NEXORA_Portfolio_Fix
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+## Build for Production
+
+```bash
+npm run build
+npm run preview
+```
+
+## Project Structure
+
+```text
+NEXORA_Portfolio_Fix/
+├── public/
+│   └── avatar.png
+├── src/
+├── index.html
+├── package.json
+├── package-lock.json
+└── vite.config.js
+```
+
+## Author
+
+**Devatharani Ramasamy**
+
+- GitHub: [Devatharani23](https://github.com/Devatharani23)
+- Portfolio: [Visit My Portfolio](https://nexora-portfolio-fix.vercel.app)
+
+---
+
+*Designed and developed with curiosity, creativity, and a passion for technology.*
