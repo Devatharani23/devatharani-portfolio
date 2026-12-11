@@ -17,24 +17,24 @@ A personal developer portfolio built with **React.js and Vite**, showcasing my t
 
 ## Portfolio Preview
 
-![NEXORA Portfolio Homepage](screenshots/home.png)
+![NEXORA Portfolio Homepage](screenshots/home.png.png)
 
 ## Screenshots
 
 ### About
-![About Section](screenshots/about.png)
+![About Section](screenshots/about.png.png)
 
 ### Projects
-![Projects Section](screenshots/projects.png)
+![Projects Section](screenshots/projects.png.png)
 
 ### Technical Skills
-![Skills Section](screenshots/skills.png)
+![Skills Section](screenshots/skills.png.png)
 
 ### Journey
-![Journey Section](screenshots/journey.png)
+![Journey Section](screenshots/journey.png.png)
 
 ### Contact
-![Contact Section](screenshots/contact.png)
+![Contact Section](screenshots/contact.png.png)
 
 ## Tech Stack
 
