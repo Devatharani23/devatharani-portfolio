@@ -1,4 +1,4 @@
-# NEXORA — Devatharani's Portfolio
+#  Devatharani's Portfolio
 
 A React + Vite portfolio with a fixed sidebar, split-screen hero, approved illustrated avatar, floating code-editor panel, bento sections, project showcases, skill constellation, journey timeline and interactive terminal.
 
