@@ -15,6 +15,27 @@ A personal developer portfolio built with **React.js and Vite**, showcasing my t
 - Interactive terminal for exploring portfolio information.
 - Responsive design for different screen sizes.
 
+## Portfolio Preview
+
+![NEXORA Portfolio Homepage](screenshots/home.png)
+
+## Screenshots
+
+### About
+![About Section](screenshots/about.png)
+
+### Projects
+![Projects Section](screenshots/projects.png)
+
+### Technical Skills
+![Skills Section](screenshots/skills.png)
+
+### Journey
+![Journey Section](screenshots/journey.png)
+
+### Contact
+![Contact Section](screenshots/contact.png)
+
 ## Tech Stack
 
 - React.js
